@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: burger-house-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
